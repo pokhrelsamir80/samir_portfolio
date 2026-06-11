@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Samir Pokhrel</title>
+  <meta name="description" content="Blog posts by Samir Pokhrel about learning web development.">
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom stylesheets -->
+  <link rel="stylesheet" href="bootstrap.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION BAR ============ -->
+  <header class="navbar">
+    <nav class="container nav-content">
+      <a href="index.html" class="nav-logo">Samir Pokhrel</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ PAGE HEADER ============ -->
+  <section class="section" style="padding-top:120px; padding-bottom:20px;">
+    <div class="container">
+      <h2 class="section-title">My Blog</h2>
+      <p class="section-subtitle">Thoughts and notes from my learning journey</p>
+    </div>
+  </section>
+
+  <!-- ============ BLOG POSTS ============ -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cards-grid">
+
+        <!-- Blog post 1 -->
+        <article class="card">
+          <div class="card-top">📘</div>
+          <div class="card-body">
+            <h3>Why I Started Learning Web Development</h3>
+            <p style="font-size:0.85rem;">Posted on 12 January 2026</p>
+            <p>
+              In my first blog post I share why I chose web development and how
+              HTML and CSS helped me build my very first web page.
+            </p>
+            <div class="tags"><span class="tag">Web Development</span></div>
+          </div>
+        </article>
+
+        <!-- Blog post 2 -->
+        <article class="card">
+          <div class="card-top">⚡</div>
+          <div class="card-body">
+            <h3>Understanding JavaScript Basics</h3>
+            <p style="font-size:0.85rem;">Posted on 28 February 2026</p>
+            <p>
+              JavaScript made my websites come alive. Here I explain variables,
+              functions and events in a simple way for beginners.
+            </p>
+            <div class="tags"><span class="tag">JavaScript</span></div>
+          </div>
+        </article>
+
+        <!-- Blog post 3 -->
+        <article class="card">
+          <div class="card-top">📱</div>
+          <div class="card-body">
+            <h3>Building Responsive Websites with Bootstrap</h3>
+            <p style="font-size:0.85rem;">Posted on 15 March 2026</p>
+            <p>
+              Bootstrap saved me a lot of time. I talk about the grid system,
+              cards and utilities that make websites mobile-friendly.
+            </p>
+            <div class="tags"><span class="tag">Bootstrap</span></div>
+          </div>
+        </article>
+
+        <!-- Blog post 4 -->
+        <article class="card">
+          <div class="card-top">🛡️</div>
+          <div class="card-body">
+            <h3>My Interest in Cybersecurity</h3>
+            <p style="font-size:0.85rem;">Posted on 2 April 2026</p>
+            <p>
+              Besides web development, I am curious about cybersecurity.
+              Here I explain why keeping applications secure matters to me.
+            </p>
+            <div class="tags"><span class="tag">Cybersecurity</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <h3>Samir Pokhrel</h3>
+      <p>BCS (Hons) Information Technology Student</p>
+      <div class="footer-links">
+        <a href="mailto:pokhrelsamir80@gmail.com">Email</a>
+        <a href="https://github.com/pokhrelsamir80" target="_blank">GitHub</a>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year">2026</span> Samir Pokhrel. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
